@@ -1,0 +1,20 @@
+/*
+Theme Name: Fresh Consultant
+Theme URI: https://example.com/fresh-consultant
+Author: Fresh Consultant
+Author URI: https://example.com
+Description: Tema WordPress responsif untuk perusahaan pelatihan dan sertifikasi K3. Dilengkapi direktori pelatihan, halaman detail, formulir pendaftaran bertahap dengan validasi, serta animasi halus.
+Version: 1.0.0
+Requires at least: 6.2
+Tested up to: 7.1
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: fresh-consultant
+Tags: business, education, one-column, two-columns, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+*/
+
+/*
+ * Gaya utama tema dimuat dari assets/css/main.css melalui functions.php.
+ * Berkas ini hanya menyimpan header tema agar WordPress mengenali tema.
+ */
